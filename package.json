@@ -1,0 +1,16 @@
+{
+  "name": "video-transcoder",
+  "version": "1.0.0",
+  "description": "批次将客户 MP4 转为 H.264 + AAC，自动压缩，网页全浏览器兼容",
+  "type": "module",
+  "scripts": {
+    "video:transcode": "node scripts/transcode-mp4.js"
+  },
+  "dependencies": {},
+  "devDependencies": {},
+  "engines": {
+    "node": ">=18.0.0"
+  },
+  "author": "Ben",
+  "license": "MIT"
+}

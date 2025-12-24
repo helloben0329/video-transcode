@@ -1,0 +1,14 @@
+# ---- Video pipeline ----
+videos/input/*
+!videos/input/.gitkeep
+
+videos/output/*
+!videos/output/.gitkeep
+
+# ---- OS ----
+.DS_Store
+
+# ---- Node ----
+node_modules/
+npm-debug.log*
+yarn-error.log*
